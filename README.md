@@ -59,7 +59,6 @@ Nossa equipe de liderança atual inclui:
 ## Contato
 
 - **Email**: [owasp-bh-chapter@googlegroups.com](mailto:owasp-bh-chapter@googlegroups.com)
-- **Meetup**: [OWASP Belo Horizonte Chapter](https://www.meetup.com/owasp-belo-horizonte-chapter/)
 - **WhatsApp**: [Grupo OWASP BH](https://www.form.spotform.com.br/cm9lu21cg0lc3ml0knte4odhy)
 
 ## Licença

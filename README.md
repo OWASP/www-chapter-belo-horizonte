@@ -54,6 +54,7 @@ Nossa equipe de liderança atual inclui:
 - [Lucas Gontijo](mailto:lucas.gontijo@owasp.org)
 - [Matheus Banhos](https://www.linkedin.com/in/matheusbanhos/)
 - [Sandro Garcia](https://www.linkedin.com/in/sandro-g-0539b0168/)
+- [Ismael Farley](https://www.linkedin.com/in/ismaeloliveirapro/)
 
 ## Contato
 
